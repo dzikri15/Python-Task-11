@@ -1,0 +1,18 @@
+=== Analisis Data Penjualan 2025 ===
+Data awal: 612 baris
+Duplikat dibuang: 13 baris
+Total_Pendapatan kosong dihitung ulang: 15 baris
+Kategori kosong diisi 'Tidak Diketahui': 10 baris
+Data bersih: 599 baris
+
+Total pendapatan 2025: Rp 3.036.319.000
+Bulan tertinggi: Mei 2025 (Rp 453.273.000)
+Total pendapatan per kategori:
+  Elektronik       Rp  1.746.500.000
+  Furnitur         Rp    867.000.000
+  Pakaian          Rp    195.740.000
+  Tidak Diketahui  Rp    115.350.000
+  Makanan          Rp    103.140.000
+  Alat Tulis       Rp      8.589.000
+
+Dashboard disimpan ke grafik/praktik3_dashboard_penjualan.png

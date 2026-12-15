@@ -1,0 +1,13 @@
+=== Generate Report Data Operasional ===
+[1] Baca data      : 370 baris dari data_operasional.csv
+[2] Bersihkan data : 10 duplikat dibuang, 24 missing values diisi median
+[3] Analisis       : deskriptif, korelasi, grouping 3 cabang
+    Korelasi terkuat: Jumlah_Transaksi vs Total_Pendapatan = 0.89
+[4] Laporan visual : heatmap, pairplot, bar plot -> laporan/
+[5] Summary text   : laporan/summary.txt
+
+Pipeline selesai. Isi folder laporan/:
+  - bar_agregasi.png
+  - heatmap_korelasi.png
+  - pairplot.png
+  - summary.txt

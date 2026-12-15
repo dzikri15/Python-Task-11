@@ -1,0 +1,21 @@
+LAPORAN ANALISIS DATA OPERASIONAL
+========================================
+Sumber data      : data_operasional.csv
+Baris awal       : 370
+Duplikat dibuang : 10
+Missing diisi    : 24 (median)
+Baris bersih     : 360
+
+Statistik deskriptif (rata-rata):
+  Jumlah_Transaksi               218.60
+  Total_Pendapatan        32.765.296.12
+  Biaya_Operasional        8.920.493.27
+  Jumlah_Karyawan                 17.42
+  Kepuasan_Pelanggan               4.24
+
+Korelasi terkuat : Jumlah_Transaksi vs Total_Pendapatan = 0.89
+
+Total pendapatan per cabang:
+  Cabang Jakarta         Rp  4.003.374.734
+  Cabang Bandung         Rp  3.912.625.265
+  Cabang Surabaya        Rp  3.879.506.606

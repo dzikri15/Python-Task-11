@@ -1,0 +1,16 @@
+=== Analisis 50 Karyawan ===
+Data disimpan ke data_karyawan_50.csv (50 baris)
+
+Rata-rata gaji per departemen:
+  IT            10 orang   Rp 9.459.846
+  Keuangan      10 orang   Rp 8.004.786
+  Operasional   10 orang   Rp 6.927.902
+  Pemasaran     10 orang   Rp 8.008.949
+  SDM           10 orang   Rp 7.825.824
+
+Gaji tertinggi: Andi Santoso (IT) - Rp 12.069.977
+
+Distribusi masa kerja (tahun):
+  rata-rata 5.9 | median 6 | min 1 | maks 11
+
+Grafik disimpan ke grafik/praktik2_gaji_departemen.png

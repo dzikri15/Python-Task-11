@@ -1,0 +1,22 @@
+=== IPK Mahasiswa (30 orang, 6 mata kuliah) ===
+Top-10 mahasiswa berdasarkan IPK:
+No  NIM          Nama                         IPK
+-------------------------------------------------
+1   20241320030  Muhammad Alamsyah           3.33
+2   20241320041  Andi Pratama                3.33
+3   20241320039  Jilan Jalilah               3.33
+4   20241320045  Eka Wijaya                  3.33
+5   20241320063  Yuni Astuti                 3.33
+6   20241320043  Citra Lestari               3.17
+7   20241320055  Oscar Fernando              3.17
+8   20241320060  Umar Farouk                 3.17
+9   20241320056  Putri Ayu                   3.17
+10  20241320046  Fitri Rahmawati             3.00
+
+Rata-rata IPK per prodi:
+  Manajemen Informatika    2.94
+  Sistem Informasi         2.98
+  Teknik Informatika       2.98
+
+Grafik disimpan ke grafik/praktik4_distribusi_ipk.png
+Data lengkap disimpan ke hasil_ipk.csv

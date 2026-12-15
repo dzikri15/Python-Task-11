@@ -1,0 +1,15 @@
+=== Simulasi 10.000 Nilai Ujian (Normal, mean=75, std=10) ===
+Rata-rata : 74.87
+Median    : 74.87
+Std dev   : 10.00
+Minimum   : 31.11
+Maksimum  : 100.00
+
+Grade       Jumlah  Persentase
+--------------------------------
+A (>85)      1.566      15.66%
+B (70-85)    5.359      53.59%
+C (55-70)    2.842      28.42%
+D (<55)        233       2.33%
+
+Histogram disimpan ke grafik/praktik1_histogram_nilai.png

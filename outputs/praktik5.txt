@@ -1,0 +1,11 @@
+=== Analisis Time-Series Transaksi Harian 2025 ===
+Total transaksi setahun : 102.412
+Total nilai setahun     : Rp 15.227.532.687
+Rata-rata transaksi/hari: 280.6
+Hari tersibuk           : 6 September 2025 (419 transaksi)
+
+Resampling mingguan : 53 minggu. tertinggi 2.443 transaksi
+Resampling bulanan  : 12 bulan. tertinggi Desember 2025 (10.480 transaksi)
+Moving average 7-hari terakhir: 340.1 transaksi
+
+Grafik disimpan ke grafik/praktik5_time_series.png

@@ -1,0 +1,613 @@
+Tanggal,Kategori,Produk,Jumlah,Harga_Satuan,Total_Pendapatan
+2025-01-13,Elektronik,Keyboard,7,450000,3150000.0
+2025-01-20,Pakaian,Celana Jeans,1,350000,350000.0
+2025-01-28,Furnitur,Meja Kerja,6,1750000,10500000.0
+2025-01-23,Makanan,Madu Murni 500ml,8,120000,
+2025-01-13,Pakaian,Kemeja,9,220000,1980000.0
+2025-01-26,Pakaian,Kemeja,2,220000,440000.0
+2025-01-24,Makanan,Madu Murni 500ml,5,120000,600000.0
+2025-01-07,Pakaian,Kemeja,5,220000,1100000.0
+2025-01-02,Elektronik,Mouse Wireless,9,250000,2250000.0
+2025-01-18,Alat Tulis,Pulpen Gel,3,12000,36000.0
+2025-01-10,Elektronik,Keyboard,8,450000,3600000.0
+2025-01-26,Elektronik,Keyboard,5,450000,2250000.0
+2025-01-06,Makanan,Madu Murni 500ml,8,120000,960000.0
+2025-01-02,Furnitur,Meja Kerja,5,1750000,8750000.0
+2025-01-20,Pakaian,Kemeja,8,220000,1760000.0
+2025-01-28,Alat Tulis,Pulpen Gel,4,12000,
+2025-01-11,Pakaian,Kemeja,10,220000,2200000.0
+2025-01-06,Elektronik,Mouse Wireless,8,250000,2000000.0
+2025-01-14,Pakaian,Kemeja,7,220000,1540000.0
+2025-01-19,Furnitur,Meja Kerja,6,1750000,10500000.0
+2025-01-24,Alat Tulis,Buku Tulis,2,15000,30000.0
+2025-01-09,Makanan,Madu Murni 500ml,1,120000,120000.0
+2025-01-23,Makanan,Madu Murni 500ml,5,120000,600000.0
+2025-01-09,Alat Tulis,Buku Tulis,9,15000,135000.0
+2025-01-04,Furnitur,Kursi Ergonomis,7,1250000,8750000.0
+2025-01-01,Alat Tulis,Buku Tulis,9,15000,135000.0
+2025-01-19,Makanan,Madu Murni 500ml,8,120000,960000.0
+2025-01-22,Pakaian,Celana Jeans,3,350000,1050000.0
+2025-01-16,Pakaian,Kemeja,6,220000,1320000.0
+2025-01-04,Elektronik,Laptop,3,8500000,
+2025-01-14,Pakaian,Celana Jeans,7,350000,2450000.0
+2025-01-22,Alat Tulis,Pulpen Gel,1,12000,12000.0
+2025-01-16,Pakaian,Celana Jeans,6,350000,2100000.0
+2025-01-09,Elektronik,Mouse Wireless,8,250000,2000000.0
+2025-01-13,Makanan,Kopi Arabika 1kg,4,180000,720000.0
+2025-01-12,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-01-07,Alat Tulis,Pulpen Gel,1,12000,12000.0
+2025-01-08,Alat Tulis,Buku Tulis,9,15000,135000.0
+2025-01-19,Alat Tulis,Buku Tulis,5,15000,75000.0
+2025-01-22,Elektronik,Mouse Wireless,6,250000,1500000.0
+2025-01-12,Alat Tulis,Pulpen Gel,5,12000,60000.0
+2025-01-05,Pakaian,Celana Jeans,4,350000,1400000.0
+2025-01-03,Furnitur,Meja Kerja,2,1750000,3500000.0
+2025-01-13,Makanan,Madu Murni 500ml,7,120000,840000.0
+2025-01-15,Makanan,Kopi Arabika 1kg,10,180000,1800000.0
+2025-01-20,Alat Tulis,Buku Tulis,5,15000,75000.0
+2025-01-11,Pakaian,Kemeja,2,220000,440000.0
+2025-01-18,Furnitur,Meja Kerja,7,1750000,12250000.0
+2025-01-03,Makanan,Kopi Arabika 1kg,10,180000,1800000.0
+2025-01-27,Furnitur,Meja Kerja,4,1750000,7000000.0
+2025-02-20,Furnitur,Kursi Ergonomis,5,1250000,6250000.0
+2025-02-28,Pakaian,Kemeja,8,220000,1760000.0
+2025-02-21,Furnitur,Kursi Ergonomis,3,1250000,3750000.0
+2025-02-08,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-02-26,Elektronik,Laptop,5,8500000,42500000.0
+2025-02-06,Elektronik,Mouse Wireless,8,250000,2000000.0
+2025-02-17,Makanan,Kopi Arabika 1kg,9,180000,1620000.0
+2025-02-24,Pakaian,Kemeja,5,220000,1100000.0
+2025-02-21,Elektronik,Keyboard,5,450000,2250000.0
+2025-02-18,Makanan,Kopi Arabika 1kg,4,180000,720000.0
+2025-02-19,Elektronik,Mouse Wireless,1,250000,250000.0
+2025-02-12,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-02-14,Makanan,Kopi Arabika 1kg,2,180000,360000.0
+2025-02-05,Elektronik,Laptop,7,8500000,59500000.0
+2025-02-17,Makanan,Kopi Arabika 1kg,2,180000,360000.0
+2025-02-26,Makanan,Kopi Arabika 1kg,3,180000,540000.0
+2025-02-10,Alat Tulis,Pulpen Gel,5,12000,60000.0
+2025-02-01,Makanan,Madu Murni 500ml,3,120000,360000.0
+2025-02-14,Elektronik,Keyboard,5,450000,2250000.0
+2025-02-03,Pakaian,Celana Jeans,1,350000,350000.0
+2025-02-14,Furnitur,Meja Kerja,7,1750000,12250000.0
+2025-02-17,Pakaian,Celana Jeans,2,350000,700000.0
+2025-02-08,Pakaian,Kemeja,9,220000,1980000.0
+2025-02-15,Alat Tulis,Buku Tulis,6,15000,90000.0
+2025-02-01,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-02-26,Furnitur,Kursi Ergonomis,1,1250000,1250000.0
+2025-02-16,Pakaian,Kemeja,4,220000,880000.0
+2025-02-19,Furnitur,Meja Kerja,7,1750000,12250000.0
+2025-02-19,,Laptop,3,8500000,25500000.0
+2025-02-22,Makanan,Madu Murni 500ml,10,120000,1200000.0
+2025-02-26,Furnitur,Meja Kerja,7,1750000,12250000.0
+2025-02-02,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-02-11,Elektronik,Mouse Wireless,6,250000,1500000.0
+2025-02-23,Furnitur,Kursi Ergonomis,5,1250000,6250000.0
+2025-02-27,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-02-15,Makanan,Kopi Arabika 1kg,7,180000,1260000.0
+2025-02-27,Alat Tulis,Buku Tulis,10,15000,150000.0
+2025-02-02,Elektronik,Laptop,6,8500000,51000000.0
+2025-02-28,Furnitur,Meja Kerja,10,1750000,17500000.0
+2025-02-21,Elektronik,Keyboard,1,450000,450000.0
+2025-02-26,Alat Tulis,Pulpen Gel,3,12000,36000.0
+2025-02-09,Elektronik,Mouse Wireless,5,250000,1250000.0
+2025-02-19,Elektronik,Keyboard,4,450000,1800000.0
+2025-02-03,Pakaian,Kemeja,9,220000,1980000.0
+2025-02-08,Makanan,Madu Murni 500ml,4,120000,480000.0
+2025-02-07,Elektronik,Keyboard,10,450000,4500000.0
+2025-02-24,,Laptop,1,8500000,8500000.0
+2025-02-06,Alat Tulis,Buku Tulis,8,15000,120000.0
+2025-02-25,Furnitur,Kursi Ergonomis,8,1250000,10000000.0
+2025-02-09,Elektronik,Laptop,3,8500000,25500000.0
+2025-03-28,Alat Tulis,Pulpen Gel,4,12000,48000.0
+2025-03-05,Pakaian,Celana Jeans,5,350000,1750000.0
+2025-03-07,Alat Tulis,Buku Tulis,2,15000,30000.0
+2025-03-19,Furnitur,Meja Kerja,1,1750000,1750000.0
+2025-03-15,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-03-17,Alat Tulis,Pulpen Gel,8,12000,96000.0
+2025-03-23,Pakaian,Kemeja,9,220000,1980000.0
+2025-03-21,Elektronik,Keyboard,1,450000,450000.0
+2025-03-04,Alat Tulis,Buku Tulis,5,15000,75000.0
+2025-03-12,Pakaian,Celana Jeans,1,350000,350000.0
+2025-03-14,Alat Tulis,Buku Tulis,2,15000,30000.0
+2025-03-27,Pakaian,Celana Jeans,4,350000,1400000.0
+2025-03-26,Pakaian,Kemeja,10,220000,2200000.0
+2025-03-16,Pakaian,Kemeja,6,220000,1320000.0
+2025-03-03,Elektronik,Mouse Wireless,9,250000,2250000.0
+2025-03-12,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-03-17,Elektronik,Keyboard,2,450000,900000.0
+2025-03-23,Elektronik,Keyboard,8,450000,3600000.0
+2025-03-22,Pakaian,Kemeja,7,220000,1540000.0
+2025-03-04,Alat Tulis,Buku Tulis,7,15000,105000.0
+2025-03-23,Furnitur,Kursi Ergonomis,3,1250000,3750000.0
+2025-03-15,Pakaian,Kemeja,4,220000,880000.0
+2025-03-25,Makanan,Madu Murni 500ml,10,120000,1200000.0
+2025-03-12,Makanan,Madu Murni 500ml,3,120000,360000.0
+2025-03-12,Elektronik,Mouse Wireless,10,250000,2500000.0
+2025-03-25,Elektronik,Mouse Wireless,10,250000,2500000.0
+2025-03-07,Furnitur,Meja Kerja,6,1750000,10500000.0
+2025-03-21,Furnitur,Meja Kerja,10,1750000,17500000.0
+2025-03-03,Alat Tulis,Pulpen Gel,10,12000,120000.0
+2025-03-17,Alat Tulis,Buku Tulis,5,15000,75000.0
+2025-03-24,Furnitur,Meja Kerja,2,1750000,3500000.0
+2025-03-05,Furnitur,Meja Kerja,10,1750000,17500000.0
+2025-03-05,Alat Tulis,Pulpen Gel,6,12000,72000.0
+2025-03-05,Elektronik,Laptop,6,8500000,51000000.0
+2025-03-01,Pakaian,Kemeja,6,220000,1320000.0
+2025-03-05,Makanan,Kopi Arabika 1kg,2,180000,360000.0
+2025-03-17,Alat Tulis,Buku Tulis,5,15000,75000.0
+2025-03-12,Pakaian,Celana Jeans,9,350000,3150000.0
+2025-03-15,Alat Tulis,Buku Tulis,10,15000,150000.0
+2025-03-24,Makanan,Madu Murni 500ml,8,120000,960000.0
+2025-03-06,Pakaian,Kemeja,5,220000,1100000.0
+2025-03-07,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-03-12,Makanan,Madu Murni 500ml,10,120000,1200000.0
+2025-03-11,Furnitur,Meja Kerja,1,1750000,1750000.0
+2025-03-03,Alat Tulis,Pulpen Gel,9,12000,108000.0
+2025-03-02,Elektronik,Keyboard,2,450000,900000.0
+2025-03-03,Pakaian,Celana Jeans,7,350000,2450000.0
+2025-03-26,Alat Tulis,Pulpen Gel,9,12000,108000.0
+2025-03-23,Furnitur,Kursi Ergonomis,4,1250000,5000000.0
+2025-03-18,Pakaian,Celana Jeans,7,350000,2450000.0
+2025-04-04,Makanan,Madu Murni 500ml,8,120000,960000.0
+2025-04-15,Alat Tulis,Pulpen Gel,4,12000,48000.0
+2025-04-13,Alat Tulis,Pulpen Gel,9,12000,108000.0
+2025-04-18,Makanan,Kopi Arabika 1kg,7,180000,1260000.0
+2025-04-04,Furnitur,Meja Kerja,1,1750000,1750000.0
+2025-04-12,Pakaian,Kemeja,2,220000,440000.0
+2025-04-11,Makanan,Kopi Arabika 1kg,4,180000,720000.0
+2025-04-10,Pakaian,Kemeja,8,220000,1760000.0
+2025-04-20,Pakaian,Kemeja,2,220000,440000.0
+2025-04-27,,Meja Kerja,8,1750000,14000000.0
+2025-04-14,Makanan,Madu Murni 500ml,9,120000,1080000.0
+2025-04-15,Makanan,Kopi Arabika 1kg,5,180000,900000.0
+2025-04-19,Alat Tulis,Pulpen Gel,5,12000,60000.0
+2025-04-15,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-04-09,Makanan,Madu Murni 500ml,1,120000,120000.0
+2025-04-06,Elektronik,Keyboard,1,450000,450000.0
+2025-04-25,Pakaian,Celana Jeans,6,350000,2100000.0
+2025-04-18,Alat Tulis,Buku Tulis,10,15000,150000.0
+2025-04-21,Makanan,Kopi Arabika 1kg,7,180000,1260000.0
+2025-04-27,Pakaian,Kemeja,6,220000,1320000.0
+2025-04-27,Makanan,Kopi Arabika 1kg,10,180000,1800000.0
+2025-04-17,Elektronik,Keyboard,5,450000,2250000.0
+2025-04-23,Pakaian,Celana Jeans,10,350000,3500000.0
+2025-04-08,Alat Tulis,Pulpen Gel,1,12000,12000.0
+2025-04-03,Makanan,Madu Murni 500ml,1,120000,120000.0
+2025-04-05,Pakaian,Celana Jeans,2,350000,700000.0
+2025-04-17,Elektronik,Mouse Wireless,1,250000,250000.0
+2025-04-15,Pakaian,Kemeja,7,220000,1540000.0
+2025-04-23,Makanan,Madu Murni 500ml,10,120000,1200000.0
+2025-04-17,Pakaian,Kemeja,3,220000,660000.0
+2025-04-04,Elektronik,Keyboard,9,450000,4050000.0
+2025-04-03,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-04-12,Pakaian,Celana Jeans,8,350000,2800000.0
+2025-04-19,Alat Tulis,Pulpen Gel,3,12000,36000.0
+2025-04-26,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-04-08,Alat Tulis,Pulpen Gel,7,12000,84000.0
+2025-04-09,Makanan,Kopi Arabika 1kg,6,180000,1080000.0
+2025-04-05,,Meja Kerja,10,1750000,17500000.0
+2025-04-13,Elektronik,Keyboard,6,450000,2700000.0
+2025-04-21,Makanan,Kopi Arabika 1kg,2,180000,360000.0
+2025-04-27,Elektronik,Mouse Wireless,10,250000,2500000.0
+2025-04-14,Furnitur,Kursi Ergonomis,7,1250000,8750000.0
+2025-04-28,Elektronik,Mouse Wireless,7,250000,1750000.0
+2025-04-27,Elektronik,Keyboard,9,450000,4050000.0
+2025-04-24,Pakaian,Kemeja,3,220000,660000.0
+2025-04-04,Alat Tulis,Pulpen Gel,2,12000,24000.0
+2025-04-20,Pakaian,Celana Jeans,1,350000,350000.0
+2025-04-13,Pakaian,Kemeja,1,220000,220000.0
+2025-04-09,Makanan,Madu Murni 500ml,5,120000,600000.0
+2025-04-13,Alat Tulis,Buku Tulis,4,15000,60000.0
+2025-05-26,Elektronik,Laptop,6,8500000,51000000.0
+2025-05-04,Makanan,Madu Murni 500ml,6,120000,720000.0
+2025-05-25,Furnitur,Kursi Ergonomis,1,1250000,1250000.0
+2025-05-24,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-05-28,Elektronik,Laptop,7,8500000,59500000.0
+2025-05-19,Elektronik,Mouse Wireless,2,250000,500000.0
+2025-05-26,Makanan,Kopi Arabika 1kg,7,180000,1260000.0
+2025-05-07,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-05-22,Pakaian,Kemeja,9,220000,1980000.0
+2025-05-26,Alat Tulis,Buku Tulis,1,15000,15000.0
+2025-05-02,Furnitur,Kursi Ergonomis,10,1250000,12500000.0
+2025-05-02,Elektronik,Laptop,2,8500000,17000000.0
+2025-05-23,Alat Tulis,Pulpen Gel,10,12000,120000.0
+2025-05-24,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-05-23,Furnitur,Meja Kerja,7,1750000,12250000.0
+2025-05-22,Alat Tulis,Pulpen Gel,2,12000,24000.0
+2025-05-24,Alat Tulis,Pulpen Gel,9,12000,108000.0
+2025-05-06,Pakaian,Kemeja,5,220000,1100000.0
+2025-05-15,Elektronik,Laptop,7,8500000,59500000.0
+2025-05-18,Pakaian,Celana Jeans,6,350000,
+2025-05-05,Elektronik,Keyboard,5,450000,2250000.0
+2025-05-06,Alat Tulis,Pulpen Gel,1,12000,12000.0
+2025-05-20,Elektronik,Laptop,1,8500000,8500000.0
+2025-05-18,Pakaian,Celana Jeans,8,350000,
+2025-05-18,Pakaian,Kemeja,1,220000,220000.0
+2025-05-25,Elektronik,Laptop,3,8500000,25500000.0
+2025-05-05,Pakaian,Celana Jeans,5,350000,
+2025-05-06,Furnitur,Meja Kerja,8,1750000,14000000.0
+2025-05-13,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-05-18,Pakaian,Celana Jeans,3,350000,1050000.0
+2025-05-05,Alat Tulis,Pulpen Gel,5,12000,60000.0
+2025-05-09,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-05-20,Pakaian,Celana Jeans,6,350000,2100000.0
+2025-05-27,Furnitur,Kursi Ergonomis,5,1250000,6250000.0
+2025-05-15,Elektronik,Laptop,5,8500000,42500000.0
+2025-05-14,Makanan,Kopi Arabika 1kg,10,180000,1800000.0
+2025-05-04,Elektronik,Laptop,10,8500000,85000000.0
+2025-05-09,Alat Tulis,Buku Tulis,1,15000,15000.0
+2025-05-18,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-05-12,Pakaian,Celana Jeans,10,350000,3500000.0
+2025-05-07,Elektronik,Mouse Wireless,9,250000,2250000.0
+2025-05-09,Alat Tulis,Pulpen Gel,7,12000,84000.0
+2025-05-12,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-05-07,Pakaian,Kemeja,2,220000,440000.0
+2025-05-16,Elektronik,Mouse Wireless,4,250000,1000000.0
+2025-05-19,Pakaian,Celana Jeans,6,350000,2100000.0
+2025-05-09,Pakaian,Celana Jeans,7,350000,2450000.0
+2025-05-16,Furnitur,Kursi Ergonomis,4,1250000,5000000.0
+2025-05-18,Elektronik,Mouse Wireless,6,250000,1500000.0
+2025-05-15,Pakaian,Kemeja,10,220000,2200000.0
+2025-06-25,Alat Tulis,Pulpen Gel,6,12000,72000.0
+2025-06-15,Elektronik,Keyboard,9,450000,4050000.0
+2025-06-23,Makanan,Madu Murni 500ml,3,120000,360000.0
+2025-06-24,Furnitur,Meja Kerja,6,1750000,10500000.0
+2025-06-04,Furnitur,Meja Kerja,1,1750000,1750000.0
+2025-06-24,Elektronik,Laptop,9,8500000,76500000.0
+2025-06-08,Alat Tulis,Buku Tulis,1,15000,15000.0
+2025-06-05,Pakaian,Kemeja,5,220000,1100000.0
+2025-06-21,Makanan,Kopi Arabika 1kg,1,180000,180000.0
+2025-06-24,Alat Tulis,Buku Tulis,5,15000,75000.0
+2025-06-11,Makanan,Madu Murni 500ml,5,120000,600000.0
+2025-06-17,Makanan,Kopi Arabika 1kg,3,180000,540000.0
+2025-06-11,Makanan,Kopi Arabika 1kg,6,180000,1080000.0
+2025-06-28,Pakaian,Celana Jeans,1,350000,350000.0
+2025-06-09,Pakaian,Celana Jeans,5,350000,1750000.0
+2025-06-20,Makanan,Madu Murni 500ml,2,120000,240000.0
+2025-06-18,Makanan,Kopi Arabika 1kg,10,180000,1800000.0
+2025-06-06,Furnitur,Meja Kerja,7,1750000,12250000.0
+2025-06-05,,Madu Murni 500ml,5,120000,600000.0
+2025-06-24,Makanan,Kopi Arabika 1kg,5,180000,900000.0
+2025-06-16,Alat Tulis,Pulpen Gel,10,12000,120000.0
+2025-06-28,Furnitur,Kursi Ergonomis,9,1250000,11250000.0
+2025-06-13,Makanan,Kopi Arabika 1kg,6,180000,1080000.0
+2025-06-03,Alat Tulis,Buku Tulis,4,15000,60000.0
+2025-06-13,Alat Tulis,Pulpen Gel,1,12000,12000.0
+2025-06-05,Pakaian,Kemeja,10,220000,
+2025-06-26,Furnitur,Meja Kerja,3,1750000,5250000.0
+2025-06-07,Alat Tulis,Buku Tulis,7,15000,105000.0
+2025-06-14,Elektronik,Laptop,2,8500000,17000000.0
+2025-06-14,Alat Tulis,Pulpen Gel,8,12000,96000.0
+2025-06-07,Elektronik,Laptop,3,8500000,25500000.0
+2025-06-18,Alat Tulis,Pulpen Gel,9,12000,108000.0
+2025-06-19,Pakaian,Celana Jeans,5,350000,1750000.0
+2025-06-02,Makanan,Madu Murni 500ml,7,120000,840000.0
+2025-06-16,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-06-24,Alat Tulis,Buku Tulis,10,15000,150000.0
+2025-06-22,Furnitur,Meja Kerja,6,1750000,10500000.0
+2025-06-15,Makanan,Madu Murni 500ml,4,120000,480000.0
+2025-06-17,Pakaian,Celana Jeans,4,350000,1400000.0
+2025-06-10,Elektronik,Keyboard,4,450000,1800000.0
+2025-06-15,Pakaian,Kemeja,9,220000,1980000.0
+2025-06-12,Pakaian,Kemeja,1,220000,220000.0
+2025-06-18,Alat Tulis,Pulpen Gel,7,12000,84000.0
+2025-06-10,Furnitur,Meja Kerja,1,1750000,1750000.0
+2025-06-01,Furnitur,Meja Kerja,3,1750000,5250000.0
+2025-06-13,Makanan,Madu Murni 500ml,7,120000,840000.0
+2025-06-17,Pakaian,Kemeja,2,220000,440000.0
+2025-06-08,Pakaian,Kemeja,5,220000,1100000.0
+2025-06-18,Elektronik,Keyboard,6,450000,2700000.0
+2025-06-18,Makanan,Madu Murni 500ml,9,120000,1080000.0
+2025-07-22,Alat Tulis,Buku Tulis,10,15000,150000.0
+2025-07-21,Makanan,Madu Murni 500ml,6,120000,720000.0
+2025-07-22,Furnitur,Kursi Ergonomis,7,1250000,8750000.0
+2025-07-04,Pakaian,Celana Jeans,1,350000,350000.0
+2025-07-13,Pakaian,Celana Jeans,9,350000,3150000.0
+2025-07-19,Makanan,Madu Murni 500ml,10,120000,1200000.0
+2025-07-28,Pakaian,Celana Jeans,2,350000,700000.0
+2025-07-21,Elektronik,Laptop,9,8500000,76500000.0
+2025-07-10,Alat Tulis,Pulpen Gel,7,12000,84000.0
+2025-07-02,,Laptop,3,8500000,25500000.0
+2025-07-14,Pakaian,Celana Jeans,10,350000,3500000.0
+2025-07-14,Alat Tulis,Pulpen Gel,9,12000,108000.0
+2025-07-12,Furnitur,Kursi Ergonomis,3,1250000,3750000.0
+2025-07-03,Elektronik,Keyboard,7,450000,3150000.0
+2025-07-23,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-07-24,Furnitur,Kursi Ergonomis,5,1250000,6250000.0
+2025-07-11,Furnitur,Meja Kerja,1,1750000,
+2025-07-04,Alat Tulis,Buku Tulis,4,15000,60000.0
+2025-07-20,Alat Tulis,Pulpen Gel,8,12000,96000.0
+2025-07-25,Makanan,Madu Murni 500ml,1,120000,120000.0
+2025-07-23,Makanan,Madu Murni 500ml,4,120000,480000.0
+2025-07-07,Furnitur,Meja Kerja,10,1750000,17500000.0
+2025-07-25,Elektronik,Mouse Wireless,3,250000,750000.0
+2025-07-15,Pakaian,Kemeja,10,220000,2200000.0
+2025-07-01,Furnitur,Kursi Ergonomis,6,1250000,
+2025-07-26,Makanan,Kopi Arabika 1kg,7,180000,1260000.0
+2025-07-07,Makanan,Madu Murni 500ml,3,120000,360000.0
+2025-07-10,Pakaian,Celana Jeans,6,350000,2100000.0
+2025-07-09,Makanan,Madu Murni 500ml,10,120000,1200000.0
+2025-07-12,Makanan,Madu Murni 500ml,5,120000,600000.0
+2025-07-25,Elektronik,Laptop,6,8500000,51000000.0
+2025-07-03,Alat Tulis,Buku Tulis,7,15000,105000.0
+2025-07-21,Makanan,Kopi Arabika 1kg,5,180000,
+2025-07-28,Pakaian,Celana Jeans,6,350000,2100000.0
+2025-07-12,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-07-17,Pakaian,Kemeja,2,220000,440000.0
+2025-07-20,,Keyboard,9,450000,4050000.0
+2025-07-11,Makanan,Madu Murni 500ml,1,120000,120000.0
+2025-07-14,Pakaian,Celana Jeans,3,350000,1050000.0
+2025-07-11,Furnitur,Meja Kerja,2,1750000,3500000.0
+2025-07-06,Elektronik,Laptop,4,8500000,34000000.0
+2025-07-13,Pakaian,Kemeja,4,220000,880000.0
+2025-07-10,Alat Tulis,Pulpen Gel,9,12000,108000.0
+2025-07-27,Pakaian,Kemeja,9,220000,1980000.0
+2025-07-16,Alat Tulis,Pulpen Gel,6,12000,72000.0
+2025-07-26,Alat Tulis,Buku Tulis,4,15000,60000.0
+2025-07-10,Furnitur,Meja Kerja,6,1750000,10500000.0
+2025-07-15,Alat Tulis,Pulpen Gel,4,12000,48000.0
+2025-07-17,Alat Tulis,Pulpen Gel,3,12000,36000.0
+2025-07-09,Makanan,Madu Murni 500ml,1,120000,120000.0
+2025-08-10,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-08-25,Elektronik,Laptop,4,8500000,34000000.0
+2025-08-16,Elektronik,Laptop,1,8500000,8500000.0
+2025-08-22,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-08-14,Makanan,Kopi Arabika 1kg,9,180000,1620000.0
+2025-08-19,Alat Tulis,Pulpen Gel,6,12000,72000.0
+2025-08-26,Furnitur,Kursi Ergonomis,7,1250000,8750000.0
+2025-08-06,Furnitur,Kursi Ergonomis,5,1250000,6250000.0
+2025-08-03,Elektronik,Mouse Wireless,4,250000,1000000.0
+2025-08-27,Pakaian,Celana Jeans,4,350000,1400000.0
+2025-08-13,Makanan,Madu Murni 500ml,10,120000,
+2025-08-27,Elektronik,Laptop,10,8500000,85000000.0
+2025-08-02,Makanan,Kopi Arabika 1kg,3,180000,540000.0
+2025-08-02,Elektronik,Laptop,6,8500000,51000000.0
+2025-08-15,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-08-02,Makanan,Kopi Arabika 1kg,1,180000,180000.0
+2025-08-11,Alat Tulis,Buku Tulis,7,15000,105000.0
+2025-08-20,Makanan,Kopi Arabika 1kg,9,180000,1620000.0
+2025-08-09,Pakaian,Kemeja,10,220000,2200000.0
+2025-08-12,Pakaian,Kemeja,3,220000,660000.0
+2025-08-04,Elektronik,Laptop,3,8500000,25500000.0
+2025-08-01,Pakaian,Celana Jeans,2,350000,700000.0
+2025-08-14,Elektronik,Mouse Wireless,3,250000,750000.0
+2025-08-13,Elektronik,Laptop,5,8500000,42500000.0
+2025-08-24,Pakaian,Celana Jeans,5,350000,1750000.0
+2025-08-10,Pakaian,Kemeja,3,220000,660000.0
+2025-08-14,Pakaian,Kemeja,10,220000,2200000.0
+2025-08-07,Alat Tulis,Pulpen Gel,4,12000,48000.0
+2025-08-27,Makanan,Kopi Arabika 1kg,3,180000,540000.0
+2025-08-13,Pakaian,Kemeja,5,220000,1100000.0
+2025-08-05,Alat Tulis,Pulpen Gel,2,12000,24000.0
+2025-08-04,Makanan,Kopi Arabika 1kg,4,180000,720000.0
+2025-08-01,,Keyboard,1,450000,450000.0
+2025-08-01,Alat Tulis,Buku Tulis,9,15000,135000.0
+2025-08-18,Elektronik,Laptop,8,8500000,68000000.0
+2025-08-16,Pakaian,Kemeja,1,220000,220000.0
+2025-08-24,Furnitur,Kursi Ergonomis,7,1250000,8750000.0
+2025-08-24,Pakaian,Kemeja,3,220000,660000.0
+2025-08-05,Pakaian,Celana Jeans,5,350000,1750000.0
+2025-08-24,Alat Tulis,Pulpen Gel,10,12000,120000.0
+2025-08-26,Furnitur,Meja Kerja,3,1750000,5250000.0
+2025-08-17,Pakaian,Kemeja,10,220000,2200000.0
+2025-08-11,Alat Tulis,Pulpen Gel,1,12000,12000.0
+2025-08-09,Makanan,Madu Murni 500ml,2,120000,240000.0
+2025-08-17,Pakaian,Celana Jeans,2,350000,700000.0
+2025-08-12,Furnitur,Meja Kerja,6,1750000,10500000.0
+2025-08-03,Makanan,Kopi Arabika 1kg,9,180000,1620000.0
+2025-08-10,Alat Tulis,Buku Tulis,8,15000,120000.0
+2025-08-05,Furnitur,Meja Kerja,8,1750000,14000000.0
+2025-08-20,Makanan,Madu Murni 500ml,9,120000,1080000.0
+2025-09-09,Furnitur,Kursi Ergonomis,9,1250000,11250000.0
+2025-09-17,Elektronik,Keyboard,2,450000,900000.0
+2025-09-05,Furnitur,Meja Kerja,8,1750000,14000000.0
+2025-09-05,Makanan,Madu Murni 500ml,1,120000,120000.0
+2025-09-28,Makanan,Madu Murni 500ml,2,120000,240000.0
+2025-09-01,,Meja Kerja,10,1750000,17500000.0
+2025-09-17,Pakaian,Celana Jeans,6,350000,2100000.0
+2025-09-26,Furnitur,Meja Kerja,6,1750000,10500000.0
+2025-09-16,Elektronik,Keyboard,5,450000,2250000.0
+2025-09-08,Elektronik,Mouse Wireless,2,250000,500000.0
+2025-09-17,Makanan,Kopi Arabika 1kg,5,180000,900000.0
+2025-09-19,Elektronik,Laptop,4,8500000,34000000.0
+2025-09-01,Alat Tulis,Pulpen Gel,2,12000,24000.0
+2025-09-07,Elektronik,Mouse Wireless,2,250000,500000.0
+2025-09-08,Alat Tulis,Pulpen Gel,9,12000,108000.0
+2025-09-16,Makanan,Madu Murni 500ml,2,120000,240000.0
+2025-09-19,Pakaian,Kemeja,8,220000,1760000.0
+2025-09-16,Pakaian,Celana Jeans,8,350000,2800000.0
+2025-09-28,Furnitur,Kursi Ergonomis,8,1250000,10000000.0
+2025-09-15,Elektronik,Mouse Wireless,10,250000,2500000.0
+2025-09-23,Alat Tulis,Buku Tulis,1,15000,15000.0
+2025-09-12,Furnitur,Kursi Ergonomis,5,1250000,
+2025-09-25,Alat Tulis,Buku Tulis,8,15000,120000.0
+2025-09-20,Makanan,Kopi Arabika 1kg,2,180000,360000.0
+2025-09-27,Pakaian,Kemeja,4,220000,880000.0
+2025-09-06,Furnitur,Meja Kerja,7,1750000,12250000.0
+2025-09-26,Alat Tulis,Pulpen Gel,10,12000,120000.0
+2025-09-14,Furnitur,Meja Kerja,4,1750000,7000000.0
+2025-09-25,Alat Tulis,Pulpen Gel,7,12000,84000.0
+2025-09-15,Makanan,Kopi Arabika 1kg,5,180000,900000.0
+2025-09-21,Elektronik,Keyboard,7,450000,3150000.0
+2025-09-16,Pakaian,Celana Jeans,10,350000,3500000.0
+2025-09-26,Pakaian,Kemeja,8,220000,1760000.0
+2025-09-23,Makanan,Madu Murni 500ml,9,120000,1080000.0
+2025-09-06,Pakaian,Kemeja,1,220000,220000.0
+2025-09-01,Pakaian,Celana Jeans,5,350000,1750000.0
+2025-09-11,Furnitur,Kursi Ergonomis,10,1250000,12500000.0
+2025-09-25,Alat Tulis,Pulpen Gel,10,12000,120000.0
+2025-09-09,Makanan,Kopi Arabika 1kg,7,180000,
+2025-09-17,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-09-17,Furnitur,Meja Kerja,1,1750000,1750000.0
+2025-09-14,Pakaian,Celana Jeans,6,350000,2100000.0
+2025-09-11,Elektronik,Laptop,4,8500000,34000000.0
+2025-09-04,Furnitur,Meja Kerja,8,1750000,14000000.0
+2025-09-20,Furnitur,Meja Kerja,4,1750000,7000000.0
+2025-09-27,Elektronik,Mouse Wireless,1,250000,250000.0
+2025-09-03,Makanan,Kopi Arabika 1kg,2,180000,360000.0
+2025-09-25,Pakaian,Celana Jeans,6,350000,2100000.0
+2025-09-06,Furnitur,Meja Kerja,5,1750000,8750000.0
+2025-09-15,Alat Tulis,Buku Tulis,5,15000,75000.0
+2025-10-08,Elektronik,Mouse Wireless,5,250000,1250000.0
+2025-10-14,Elektronik,Laptop,1,8500000,8500000.0
+2025-10-19,Elektronik,Keyboard,3,450000,1350000.0
+2025-10-04,Makanan,Kopi Arabika 1kg,9,180000,1620000.0
+2025-10-09,Furnitur,Meja Kerja,2,1750000,3500000.0
+2025-10-25,Furnitur,Kursi Ergonomis,4,1250000,5000000.0
+2025-10-28,Makanan,Madu Murni 500ml,2,120000,240000.0
+2025-10-27,Makanan,Madu Murni 500ml,4,120000,480000.0
+2025-10-04,Pakaian,Kemeja,5,220000,1100000.0
+2025-10-16,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-10-24,Pakaian,Kemeja,9,220000,1980000.0
+2025-10-16,Makanan,Madu Murni 500ml,5,120000,600000.0
+2025-10-08,Pakaian,Kemeja,1,220000,220000.0
+2025-10-24,Pakaian,Kemeja,2,220000,440000.0
+2025-10-21,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-10-11,Makanan,Kopi Arabika 1kg,9,180000,1620000.0
+2025-10-22,Alat Tulis,Buku Tulis,2,15000,30000.0
+2025-10-06,Elektronik,Keyboard,1,450000,450000.0
+2025-10-04,Makanan,Madu Murni 500ml,5,120000,600000.0
+2025-10-03,Furnitur,Kursi Ergonomis,8,1250000,10000000.0
+2025-10-24,Furnitur,Meja Kerja,2,1750000,3500000.0
+2025-10-12,Makanan,Kopi Arabika 1kg,7,180000,1260000.0
+2025-10-07,Elektronik,Mouse Wireless,2,250000,500000.0
+2025-10-24,Alat Tulis,Pulpen Gel,2,12000,24000.0
+2025-10-10,Pakaian,Celana Jeans,8,350000,2800000.0
+2025-10-07,Pakaian,Celana Jeans,8,350000,2800000.0
+2025-10-05,Furnitur,Meja Kerja,3,1750000,5250000.0
+2025-10-25,Elektronik,Keyboard,1,450000,450000.0
+2025-10-15,Elektronik,Keyboard,4,450000,1800000.0
+2025-10-15,Furnitur,Meja Kerja,5,1750000,8750000.0
+2025-10-13,Furnitur,Kursi Ergonomis,9,1250000,11250000.0
+2025-10-04,Furnitur,Meja Kerja,4,1750000,7000000.0
+2025-10-14,Elektronik,Keyboard,1,450000,450000.0
+2025-10-05,Alat Tulis,Pulpen Gel,2,12000,24000.0
+2025-10-06,Furnitur,Kursi Ergonomis,10,1250000,12500000.0
+2025-10-01,Elektronik,Laptop,9,8500000,76500000.0
+2025-10-26,Furnitur,Meja Kerja,2,1750000,3500000.0
+2025-10-18,Elektronik,Laptop,10,8500000,85000000.0
+2025-10-12,Elektronik,Mouse Wireless,10,250000,2500000.0
+2025-10-06,Pakaian,Celana Jeans,7,350000,
+2025-10-23,Alat Tulis,Pulpen Gel,2,12000,24000.0
+2025-10-14,Alat Tulis,Pulpen Gel,4,12000,48000.0
+2025-10-26,Alat Tulis,Buku Tulis,9,15000,135000.0
+2025-10-02,Makanan,Kopi Arabika 1kg,6,180000,1080000.0
+2025-10-23,Alat Tulis,Buku Tulis,1,15000,15000.0
+2025-10-22,Makanan,Madu Murni 500ml,1,120000,120000.0
+2025-10-06,Makanan,Madu Murni 500ml,9,120000,1080000.0
+2025-10-13,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-10-01,Furnitur,Kursi Ergonomis,8,1250000,10000000.0
+2025-10-08,Pakaian,Celana Jeans,3,350000,1050000.0
+2025-11-13,Alat Tulis,Buku Tulis,4,15000,60000.0
+2025-11-05,Makanan,Kopi Arabika 1kg,5,180000,900000.0
+2025-11-12,Makanan,Madu Murni 500ml,5,120000,600000.0
+2025-11-09,Elektronik,Keyboard,7,450000,3150000.0
+2025-11-13,Pakaian,Celana Jeans,8,350000,2800000.0
+2025-11-17,Furnitur,Kursi Ergonomis,7,1250000,8750000.0
+2025-11-27,,Mouse Wireless,7,250000,1750000.0
+2025-11-05,Pakaian,Kemeja,6,220000,1320000.0
+2025-11-24,Elektronik,Keyboard,10,450000,4500000.0
+2025-11-13,Pakaian,Kemeja,10,220000,2200000.0
+2025-11-21,Furnitur,Kursi Ergonomis,8,1250000,10000000.0
+2025-11-15,Furnitur,Kursi Ergonomis,5,1250000,6250000.0
+2025-11-09,Makanan,Madu Murni 500ml,2,120000,240000.0
+2025-11-11,Furnitur,Kursi Ergonomis,8,1250000,10000000.0
+2025-11-12,Makanan,Madu Murni 500ml,4,120000,480000.0
+2025-11-21,Alat Tulis,Pulpen Gel,2,12000,24000.0
+2025-11-26,Pakaian,Celana Jeans,8,350000,2800000.0
+2025-11-19,Furnitur,Meja Kerja,2,1750000,3500000.0
+2025-11-12,Pakaian,Kemeja,7,220000,1540000.0
+2025-11-04,Pakaian,Kemeja,3,220000,660000.0
+2025-11-19,Alat Tulis,Buku Tulis,4,15000,60000.0
+2025-11-19,Elektronik,Mouse Wireless,8,250000,2000000.0
+2025-11-10,Furnitur,Meja Kerja,9,1750000,15750000.0
+2025-11-22,Alat Tulis,Buku Tulis,2,15000,30000.0
+2025-11-07,Alat Tulis,Pulpen Gel,8,12000,96000.0
+2025-11-04,Alat Tulis,Pulpen Gel,2,12000,24000.0
+2025-11-04,Alat Tulis,Buku Tulis,8,15000,120000.0
+2025-11-19,Furnitur,Meja Kerja,3,1750000,5250000.0
+2025-11-06,Alat Tulis,Pulpen Gel,8,12000,96000.0
+2025-11-20,Alat Tulis,Pulpen Gel,6,12000,72000.0
+2025-11-18,Makanan,Madu Murni 500ml,6,120000,720000.0
+2025-11-18,Makanan,Kopi Arabika 1kg,4,180000,720000.0
+2025-11-28,Elektronik,Laptop,8,8500000,68000000.0
+2025-11-20,Pakaian,Kemeja,5,220000,1100000.0
+2025-11-12,Pakaian,Kemeja,6,220000,1320000.0
+2025-11-18,Makanan,Madu Murni 500ml,10,120000,1200000.0
+2025-11-27,Furnitur,Meja Kerja,2,1750000,3500000.0
+2025-11-10,Alat Tulis,Pulpen Gel,4,12000,48000.0
+2025-11-14,Alat Tulis,Pulpen Gel,8,12000,96000.0
+2025-11-10,Pakaian,Celana Jeans,9,350000,3150000.0
+2025-11-26,Alat Tulis,Buku Tulis,5,15000,75000.0
+2025-11-24,Alat Tulis,Pulpen Gel,4,12000,48000.0
+2025-11-21,Alat Tulis,Pulpen Gel,1,12000,12000.0
+2025-11-22,Alat Tulis,Pulpen Gel,3,12000,36000.0
+2025-11-13,Elektronik,Mouse Wireless,7,250000,1750000.0
+2025-11-19,Makanan,Kopi Arabika 1kg,7,180000,1260000.0
+2025-11-08,Makanan,Kopi Arabika 1kg,4,180000,720000.0
+2025-11-12,Pakaian,Celana Jeans,4,350000,1400000.0
+2025-11-23,Furnitur,Meja Kerja,7,1750000,12250000.0
+2025-11-05,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-12-10,Furnitur,Meja Kerja,1,1750000,1750000.0
+2025-12-24,Pakaian,Celana Jeans,2,350000,700000.0
+2025-12-22,Furnitur,Meja Kerja,7,1750000,12250000.0
+2025-12-11,Makanan,Kopi Arabika 1kg,2,180000,360000.0
+2025-12-06,Pakaian,Celana Jeans,3,350000,1050000.0
+2025-12-12,Alat Tulis,Buku Tulis,1,15000,15000.0
+2025-12-27,Pakaian,Celana Jeans,9,350000,
+2025-12-02,Furnitur,Kursi Ergonomis,7,1250000,8750000.0
+2025-12-23,Alat Tulis,Buku Tulis,6,15000,90000.0
+2025-12-25,Furnitur,Meja Kerja,5,1750000,8750000.0
+2025-12-04,Furnitur,Kursi Ergonomis,5,1250000,6250000.0
+2025-12-05,Makanan,Madu Murni 500ml,6,120000,720000.0
+2025-12-16,Elektronik,Mouse Wireless,6,250000,1500000.0
+2025-12-20,Furnitur,Kursi Ergonomis,3,1250000,3750000.0
+2025-12-28,Makanan,Madu Murni 500ml,1,120000,120000.0
+2025-12-15,Elektronik,Keyboard,1,450000,450000.0
+2025-12-21,Elektronik,Laptop,7,8500000,59500000.0
+2025-12-09,Elektronik,Keyboard,4,450000,1800000.0
+2025-12-12,Furnitur,Meja Kerja,2,1750000,3500000.0
+2025-12-19,Furnitur,Meja Kerja,4,1750000,7000000.0
+2025-12-23,Makanan,Kopi Arabika 1kg,4,180000,720000.0
+2025-12-23,Makanan,Madu Murni 500ml,10,120000,1200000.0
+2025-12-10,Alat Tulis,Buku Tulis,4,15000,60000.0
+2025-12-23,Furnitur,Kursi Ergonomis,8,1250000,10000000.0
+2025-12-26,Elektronik,Mouse Wireless,3,250000,750000.0
+2025-12-25,Furnitur,Meja Kerja,6,1750000,10500000.0
+2025-12-05,Alat Tulis,Buku Tulis,4,15000,60000.0
+2025-12-02,Furnitur,Kursi Ergonomis,3,1250000,3750000.0
+2025-12-01,Pakaian,Kemeja,3,220000,660000.0
+2025-12-22,Elektronik,Mouse Wireless,9,250000,2250000.0
+2025-12-19,Elektronik,Laptop,4,8500000,34000000.0
+2025-12-05,Makanan,Madu Murni 500ml,4,120000,480000.0
+2025-12-25,Elektronik,Laptop,1,8500000,8500000.0
+2025-12-16,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-12-03,Pakaian,Celana Jeans,1,350000,350000.0
+2025-12-21,Pakaian,Kemeja,6,220000,1320000.0
+2025-12-22,Pakaian,Kemeja,4,220000,880000.0
+2025-12-22,Furnitur,Kursi Ergonomis,6,1250000,7500000.0
+2025-12-11,Makanan,Kopi Arabika 1kg,4,180000,720000.0
+2025-12-06,Pakaian,Kemeja,7,220000,1540000.0
+2025-12-04,Makanan,Madu Murni 500ml,10,120000,1200000.0
+2025-12-05,Makanan,Kopi Arabika 1kg,4,180000,720000.0
+2025-12-24,Elektronik,Laptop,1,8500000,8500000.0
+2025-12-28,Elektronik,Mouse Wireless,7,250000,1750000.0
+2025-12-19,Alat Tulis,Buku Tulis,10,15000,150000.0
+2025-12-12,Elektronik,Mouse Wireless,10,250000,2500000.0
+2025-12-28,Elektronik,Keyboard,10,450000,4500000.0
+2025-12-06,Alat Tulis,Pulpen Gel,5,12000,60000.0
+2025-12-19,Makanan,Kopi Arabika 1kg,5,180000,900000.0
+2025-12-21,Alat Tulis,Buku Tulis,3,15000,45000.0
+2025-03-14,Alat Tulis,Buku Tulis,2,15000,30000.0
+2025-09-15,Elektronik,Mouse Wireless,10,250000,2500000.0
+2025-12-15,Elektronik,Keyboard,1,450000,450000.0
+2025-02-19,Furnitur,Meja Kerja,7,1750000,12250000.0
+2025-04-03,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-06-16,Makanan,Kopi Arabika 1kg,8,180000,1440000.0
+2025-01-10,Elektronik,Keyboard,8,450000,3600000.0
+2025-10-03,Furnitur,Kursi Ergonomis,8,1250000,10000000.0
+2025-02-19,,Laptop,3,8500000,25500000.0
+2025-07-09,Makanan,Madu Murni 500ml,1,120000,120000.0
+2025-02-06,Elektronik,Mouse Wireless,8,250000,2000000.0
+2025-03-22,Pakaian,Kemeja,7,220000,1540000.0
